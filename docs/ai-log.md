@@ -37,3 +37,5 @@ AI-інструменти:
    Виправлення: повторний запит з вимогою виконати всі 9 пунктів — отримано повну таблицю і `CHECK PASSED`. Висновок: звіт агента треба звіряти з інструкцією.
 4. **Застарілий ключ `mode: agent`.** VS Code повідомив: «6 workspace customizations need an update».
    Виправлення: через Copilot ключ замінено на `agent: build-engineer` в усіх 6 prompt-файлах.
+5. **Відмова 403 під час push до репозиторію на університетському акаунті.** Після перенесення репозиторію на акаунт `virakrylova` (університетська пошта, Copilot Student) `git push` повернув «Permission to virakrylova/401CSAD11.git denied to ViraKrylovaKi2023 … 403»: менеджер облікових даних Windows підставляв збережений вхід попереднього акаунта.
+   Виправлення: `cmdkey /delete:git:https://github.com`, повторний вхід у браузері як `virakrylova`, push пройшов; CI #2 — Success на 3 ОС.
