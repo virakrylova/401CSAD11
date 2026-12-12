@@ -55,9 +55,9 @@ tools: ['editFiles', 'runCommands', 'search']
 - оголошувати успіх, якщо команда `check` завершилась з помилкою.
 
 ## Критерії успішного завершення
-- [ ] `mvn -B verify` завершується з кодом 0;
-- [ ] створено виконуваний файл `build/hello.jar`, `java -jar build/hello.jar` друкує `Hello, World!`;
-- [ ] тест `BasicAddition` проходить;
-- [ ] `ci.yml` містить matrix `ubuntu-latest`, `windows-latest`, `macos-latest` і викликає лише `ci.sh`/`ci.bat`;
-- [ ] `build/` не відстежується Git (`git check-ignore build` → `build`);
-- [ ] `/check` повертає `CHECK PASSED`.
+- `mvn -B verify` завершується з кодом 0;
+- створено виконуваний файл `build/hello.jar`, `java -jar build/hello.jar` друкує `Hello, World!`;
+- тест `BasicAddition` проходить;
+- `ci.yml` містить matrix `ubuntu-latest`, `windows-latest`, `macos-latest` і викликає лише `ci.sh`/`ci.bat`;
+- `build/` не відстежується Git (`git check-ignore build` → `build`);
+- `/check` повертає `CHECK PASSED`.
