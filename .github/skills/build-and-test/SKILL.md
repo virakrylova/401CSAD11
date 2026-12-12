@@ -24,7 +24,8 @@ description: Налаштування складання Maven, тестової
 2. **test-function** — метод `App.add(int a, int b)`.
 3. **unit-test** — `tests/ua/lpnu/hello/AppTest.java` з тестами `BasicAddition` і `Greeting`.
 4. **ci-scripts** — `ci.sh` (bash, `set -euo pipefail`) і `ci.bat` (ASCII, `|| exit /b 1` після кожної команди):
-   перевірка інструментів → `mvn -B -ntp clean verify` → `java -jar build/hello.jar`.
+   перевірка інструментів → `call mvn ... || exit /b 1` → `java -jar build/hello.jar`.
+   У `ci.bat` викликати `mvn` через `call`, зокрема `call mvn -v || exit /b 1` і `call mvn -B -ntp clean verify || exit /b 1`.
 
 ## Результат
 `pom.xml`, `tests/ua/lpnu/hello/AppTest.java`, `ci.sh`, `ci.bat`; після запуску — `build/hello.jar`, `build/surefire-reports/`.
